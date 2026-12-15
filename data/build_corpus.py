@@ -66,7 +66,7 @@ def main():
             ids.append(submission_id)
         family_members[family_id] = ids
 
-    with (DATA / "submissions.jsonl").open("w", encoding="utf-8") as file:
+    with (DATA / "lab2_submissions.jsonl").open("w", encoding="utf-8") as file:
         for row in submissions:
             file.write(json.dumps(row, ensure_ascii=False) + "\n")
 
@@ -129,7 +129,7 @@ def main():
             for row in sorted(submissions, key=lambda value: value["submission_id"])
         ],
     }
-    (DATA / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    (DATA / "lab2_manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     config = {
         "config_version": "token-tfidf-1",
@@ -166,7 +166,7 @@ def main():
                        "code": "def solve(value):\n    return value + %d\n" % (index % 17)}
                 file.write(json.dumps(row) + "\n")
 
-    print("Записей:", len(submissions))
+    print("Записей ЛР2:", len(submissions))
     print("Размеченных пар:", len(pairs))
     print("template_only:", sum(pair["template_only"] for pair in pairs))
 

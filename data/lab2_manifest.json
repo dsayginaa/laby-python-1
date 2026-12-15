@@ -1,0 +1,216 @@
+{
+  "processing_version": "corpus-1",
+  "description": "Выдуманные данные, созданные для проверки лабораторной работы.",
+  "items": [
+    {
+      "submission_id": "lab2-00-0",
+      "assignment_id": "assignment-squares",
+      "family_id": "family-00",
+      "origin": "base",
+      "submission_hash": "1119f7e7b6d5099db028391447ce9cb42c24df4677a9cb2655ec33b1775d01d5"
+    },
+    {
+      "submission_id": "lab2-00-1",
+      "assignment_id": "assignment-squares",
+      "family_id": "family-00",
+      "origin": "formatting",
+      "submission_hash": "0812641eaf1099bd6ede4583b5e0db050b77dda5131a0731557854952bd69176"
+    },
+    {
+      "submission_id": "lab2-00-2",
+      "assignment_id": "assignment-squares",
+      "family_id": "family-00",
+      "origin": "renamed",
+      "submission_hash": "e5a099bf3b2b46c6f9d545712536afe44a902273cf04b8fc3e3c4872fd10c9dc"
+    },
+    {
+      "submission_id": "lab2-01-0",
+      "assignment_id": "assignment-squares",
+      "family_id": "family-01",
+      "origin": "base",
+      "submission_hash": "0073c566d1e410964fc018aace04fd8e166e8de66a62ead942e2e69780ecf6af"
+    },
+    {
+      "submission_id": "lab2-01-1",
+      "assignment_id": "assignment-squares",
+      "family_id": "family-01",
+      "origin": "formatting",
+      "submission_hash": "3cbe67be68216ad3709b3c4fced708c8915d7b239d057d10c8543c70fd1206dc"
+    },
+    {
+      "submission_id": "lab2-01-2",
+      "assignment_id": "assignment-squares",
+      "family_id": "family-01",
+      "origin": "renamed",
+      "submission_hash": "b5a0fd512a80e2fd304028ec6a0753609d7ed96dd109d316287a1e4e27571994"
+    },
+    {
+      "submission_id": "lab2-02-0",
+      "assignment_id": "assignment-squares",
+      "family_id": "family-02",
+      "origin": "base",
+      "submission_hash": "8169e0712766fa0f9201af8b2ccffde30a4c4bd9100a28ccae617b316d086c1a"
+    },
+    {
+      "submission_id": "lab2-02-1",
+      "assignment_id": "assignment-squares",
+      "family_id": "family-02",
+      "origin": "formatting",
+      "submission_hash": "455e4cdfeeeeb6b012db881643eaefe485f9ce3e792b23a50b136de3f7c05062"
+    },
+    {
+      "submission_id": "lab2-02-2",
+      "assignment_id": "assignment-squares",
+      "family_id": "family-02",
+      "origin": "renamed",
+      "submission_hash": "ff2403e045f7b8f31f3e42fb4fdd9922061245add0eacfbe512a55eee45dd461"
+    },
+    {
+      "submission_id": "lab2-03-0",
+      "assignment_id": "assignment-squares",
+      "family_id": "family-03",
+      "origin": "base",
+      "submission_hash": "264909bd6165226b284d5e0acdb921722dd8b0cd252d4a6e75875fa800276327"
+    },
+    {
+      "submission_id": "lab2-03-1",
+      "assignment_id": "assignment-squares",
+      "family_id": "family-03",
+      "origin": "formatting",
+      "submission_hash": "763ade11a6e40547955f2021df7ba4311e5af53a1ae303d860d96a0b80f979a2"
+    },
+    {
+      "submission_id": "lab2-03-2",
+      "assignment_id": "assignment-squares",
+      "family_id": "family-03",
+      "origin": "renamed",
+      "submission_hash": "35cc489f24503677fe5fd79969271c235807c6bd2c929c73b8622f757e7f9d0a"
+    },
+    {
+      "submission_id": "lab2-04-0",
+      "assignment_id": "assignment-squares",
+      "family_id": "family-04",
+      "origin": "base",
+      "submission_hash": "cc2024d7586705517617af01e5ae1c4adceb9e00acd862e52f0ffcf0f6bd39d0"
+    },
+    {
+      "submission_id": "lab2-04-1",
+      "assignment_id": "assignment-squares",
+      "family_id": "family-04",
+      "origin": "formatting",
+      "submission_hash": "753d91c648fc07040bbefc2ac75015651f1f1186b764fa06845ddc81c5b070cd"
+    },
+    {
+      "submission_id": "lab2-04-2",
+      "assignment_id": "assignment-squares",
+      "family_id": "family-04",
+      "origin": "renamed",
+      "submission_hash": "1ee6e9420e39bbc4dee2665643f144342ca8982c2be075b2b6734544bccd2a14"
+    },
+    {
+      "submission_id": "lab2-05-0",
+      "assignment_id": "assignment-squares",
+      "family_id": "family-05",
+      "origin": "base",
+      "submission_hash": "666c56efa24bdb6f4fa1d9bb655bf59b11ab1ea2be6bcffa5fb1fcba440cd2d3"
+    },
+    {
+      "submission_id": "lab2-05-1",
+      "assignment_id": "assignment-squares",
+      "family_id": "family-05",
+      "origin": "formatting",
+      "submission_hash": "7902870b5878c3f95f8223d0a4321570aeb79a5f01a3a774e63d01820b59ce63"
+    },
+    {
+      "submission_id": "lab2-05-2",
+      "assignment_id": "assignment-squares",
+      "family_id": "family-05",
+      "origin": "renamed",
+      "submission_hash": "3d44ffd851660719637ecbf8d500f53517d0dc82ddeeaa99513e364c66a584c0"
+    },
+    {
+      "submission_id": "lab2-06-0",
+      "assignment_id": "assignment-squares",
+      "family_id": "family-06",
+      "origin": "base",
+      "submission_hash": "394619331c04f1ef6c0539e0d86d9884e5bf167308828eb3aea7195b7ac369a6"
+    },
+    {
+      "submission_id": "lab2-06-1",
+      "assignment_id": "assignment-squares",
+      "family_id": "family-06",
+      "origin": "formatting",
+      "submission_hash": "488a0e561e1744e3589039afdb4810d98225ad1f3b19deeb39ebfde2fd53e08b"
+    },
+    {
+      "submission_id": "lab2-06-2",
+      "assignment_id": "assignment-squares",
+      "family_id": "family-06",
+      "origin": "renamed",
+      "submission_hash": "1856e570946d28e6d3f86fef35e80fb2b53a3b403253fc78a6e181febee9a660"
+    },
+    {
+      "submission_id": "lab2-07-0",
+      "assignment_id": "assignment-squares",
+      "family_id": "family-07",
+      "origin": "base",
+      "submission_hash": "7042929d26a1649c75e308957b16ea6ab7adc699aacf9dd983e3e2f11b8edeb4"
+    },
+    {
+      "submission_id": "lab2-07-1",
+      "assignment_id": "assignment-squares",
+      "family_id": "family-07",
+      "origin": "formatting",
+      "submission_hash": "90c2a80fe33f683c3d621a04329ddeb711ffd72696b00ec796a4e6876629fe00"
+    },
+    {
+      "submission_id": "lab2-07-2",
+      "assignment_id": "assignment-squares",
+      "family_id": "family-07",
+      "origin": "renamed",
+      "submission_hash": "3512a72b2675af5400bf2774b008741cf034fb44f021b0a0271b1cd44fd5f246"
+    },
+    {
+      "submission_id": "lab2-08-0",
+      "assignment_id": "assignment-squares",
+      "family_id": "family-08",
+      "origin": "base",
+      "submission_hash": "de0e3a9f1fc500a82f68bd75de516a80826a923c6995d2c134971912af1c9b5c"
+    },
+    {
+      "submission_id": "lab2-08-1",
+      "assignment_id": "assignment-squares",
+      "family_id": "family-08",
+      "origin": "formatting",
+      "submission_hash": "b0c0721832c3e5cfc0f08aa9ef72cefe445af4c4bb8687effaaf945ebddb213e"
+    },
+    {
+      "submission_id": "lab2-08-2",
+      "assignment_id": "assignment-squares",
+      "family_id": "family-08",
+      "origin": "renamed",
+      "submission_hash": "0f0e9bb0257043b70575f90c9fc714ed54396ad7c2243124feefc48f9b90221b"
+    },
+    {
+      "submission_id": "lab2-09-0",
+      "assignment_id": "assignment-squares",
+      "family_id": "family-09",
+      "origin": "base",
+      "submission_hash": "e8bff7d65f08810fe4ba2a572f890e32157581a96fc4fcd992a4da3cd6d23a1b"
+    },
+    {
+      "submission_id": "lab2-09-1",
+      "assignment_id": "assignment-squares",
+      "family_id": "family-09",
+      "origin": "formatting",
+      "submission_hash": "b587869218280f23331f5d92cd23b452ee23f35970773ab53e9b6eb5e22a8d83"
+    },
+    {
+      "submission_id": "lab2-09-2",
+      "assignment_id": "assignment-squares",
+      "family_id": "family-09",
+      "origin": "renamed",
+      "submission_hash": "9007c988a857203ef8cb4f6827305b936e51e21a7cabbfad6150ed9f92fd14a5"
+    }
+  ]
+}
