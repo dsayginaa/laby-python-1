@@ -9,7 +9,7 @@
 По проекту нужен Python 3.12 или новее. Сначала проверь версию командой `python3 --version`. Если увидишь меньше 3.12, поставь Python 3.12 и выбери его в Terminal. Открой Terminal и перейди в папку `lab1`:
 
 ```bash
-cd путь/к/lab1
+cd путь/к/laby-python-1
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -e ".[tracking]"
@@ -56,7 +56,7 @@ PYTHONPATH=src python -m unittest discover -s tests -v
 
 ## Что приложить к ЛР1
 
-Прикладывай папку проекта целиком или архив папки `lab1`: в ней есть исходники, данные, проверки, `pyproject.toml`, README и отчёты. Для ЛР2 приложи созданный `experiment.json`; если преподаватель попросит MLflow, приложи также папку `mlruns`.
+Прикладывай папку проекта целиком или архив папки проекта: в ней есть исходники, данные, проверки, `pyproject.toml`, README и отчёты. Для ЛР2 приложи созданный `experiment.json`; если преподаватель попросит MLflow, приложи также папку `mlruns`.
 
 Если установка не сработала из-за интернета, для быстрой проверки можно запустить `PYTHONPATH=src python3 -m lab1.cli import data/submissions.jsonl`. Это не заменяет проверку установки пакета в требуемом Python.
 
