@@ -15,7 +15,18 @@ def main() -> None:
     import_cmd.add_argument("file", type=Path)
     analyze_cmd = commands.add_parser("analyze-demo")
     analyze_cmd.add_argument("file", type=Path)
+    experiment_cmd = commands.add_parser("experiment")
+    experiment_cmd.add_argument("--output", type=Path, default=None)
     args = parser.parse_args()
+
+    if args.command == "experiment":
+        from lab1.experiment import run
+
+        report = run(args.output)
+        print("Отчёт записан. Корпус:", report["corpus_submissions"],
+              "сдач; пар:", report["labelled_pairs"])
+        print("Файл отчёта:", args.output or "experiment.json")
+        return
 
     repository = MemoryRepository()
     service = SubmissionService(repository)
