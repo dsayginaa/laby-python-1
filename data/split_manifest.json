@@ -1,0 +1,55 @@
+{
+  "split_version": "family-split-1",
+  "split_by": "family_id",
+  "seed": 42,
+  "families": {
+    "family-00": "train",
+    "family-01": "train",
+    "family-02": "train",
+    "family-03": "train",
+    "family-04": "validation",
+    "family-05": "validation",
+    "family-06": "validation",
+    "family-07": "test",
+    "family-08": "test",
+    "family-09": "test"
+  },
+  "submission_ids": {
+    "train": [
+      "lab2-00-0",
+      "lab2-00-1",
+      "lab2-00-2",
+      "lab2-01-0",
+      "lab2-01-1",
+      "lab2-01-2",
+      "lab2-02-0",
+      "lab2-02-1",
+      "lab2-02-2",
+      "lab2-03-0",
+      "lab2-03-1",
+      "lab2-03-2"
+    ],
+    "validation": [
+      "lab2-04-0",
+      "lab2-04-1",
+      "lab2-04-2",
+      "lab2-05-0",
+      "lab2-05-1",
+      "lab2-05-2",
+      "lab2-06-0",
+      "lab2-06-1",
+      "lab2-06-2"
+    ],
+    "test": [
+      "lab2-07-0",
+      "lab2-07-1",
+      "lab2-07-2",
+      "lab2-08-0",
+      "lab2-08-1",
+      "lab2-08-2",
+      "lab2-09-0",
+      "lab2-09-1",
+      "lab2-09-2"
+    ]
+  }
+}

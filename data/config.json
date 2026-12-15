@@ -1,0 +1,26 @@
+{
+  "config_version": "token-tfidf-1",
+  "token_n": 3,
+  "template_id": "template-import",
+  "allowed_templates": {
+    "template-import": "from typing import Iterable"
+  },
+  "split_by": "family_id",
+  "train_families": [
+    "family-00",
+    "family-01",
+    "family-02",
+    "family-03"
+  ],
+  "validation_families": [
+    "family-04",
+    "family-05",
+    "family-06"
+  ],
+  "test_families": [
+    "family-07",
+    "family-08",
+    "family-09"
+  ],
+  "processing_version": "corpus-1"
+}
