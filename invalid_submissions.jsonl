@@ -1,0 +1,4 @@
+{broken json
+{"schema_version":1,"submission_id":"bad-empty-student","student_id":"  ","assignment_id":"assignment-01","submitted_at":"2026-09-01T10:20:00+03:00","text":"учебная запись","code":"","template_id":null,"ai_declaration":{"used":false,"tool":null,"purpose":null,"verified_by_student":true}}
+{"schema_version":1,"submission_id":"bad-no-zone","student_id":"student-020","assignment_id":"assignment-01","submitted_at":"2026-09-01T10:20:00","text":"учебная запись","code":"","template_id":null,"ai_declaration":{"used":false,"tool":null,"purpose":null,"verified_by_student":true}}
+{"schema_version":1,"submission_id":"bad-unknown","student_id":"student-021","assignment_id":"assignment-01","submitted_at":"2026-09-01T10:20:00+03:00","text":"учебная запись","code":"","template_id":null,"ai_declaration":{"used":false,"tool":null,"purpose":null,"verified_by_student":true},"extra":"неизвестное поле"}
