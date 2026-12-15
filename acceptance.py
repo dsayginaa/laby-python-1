@@ -3,8 +3,8 @@ import json
 from dataclasses import dataclass
 from typing import Protocol
 
-from school_lab.models import Submission
-from school_lab.validation import SubmissionError, parse_submission
+from lab1.models import Submission
+from lab1.validation import SubmissionError, parse_submission
 
 
 def stable_hash(value: object) -> str:

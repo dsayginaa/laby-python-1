@@ -2,10 +2,10 @@ import argparse
 import json
 from pathlib import Path
 
-from school_lab.acceptance import MemoryRepository, SubmissionService
-from school_lab.importer import import_jsonl, write_manifest
-from school_lab.models import AnalysisContext, Assignment
-from school_lab.analysis import AnalysisService, AnalyzerRegistry, BaselineAnalyzer, StubAnalyzer
+from lab1.acceptance import MemoryRepository, SubmissionService
+from lab1.importer import import_jsonl, write_manifest
+from lab1.models import AnalysisContext, Assignment
+from lab1.analysis import AnalysisService, AnalyzerRegistry, BaselineAnalyzer, StubAnalyzer
 
 
 def main() -> None:

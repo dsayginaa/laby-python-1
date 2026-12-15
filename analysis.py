@@ -3,8 +3,8 @@ import json
 from dataclasses import asdict
 from typing import Protocol
 
-from school_lab.models import AnalysisContext, AnalysisReport, Evidence, Finding, Submission, now_text
-from school_lab.acceptance import submission_hash
+from lab1.models import AnalysisContext, AnalysisReport, Evidence, Finding, Submission, now_text
+from lab1.acceptance import submission_hash
 
 
 def config_hash(context: AnalysisContext) -> str:

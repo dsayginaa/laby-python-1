@@ -1,7 +1,7 @@
 import json
 from datetime import datetime
 
-from school_lab.models import AIDeclaration, Submission
+from lab1.models import AIDeclaration, Submission
 
 
 class SubmissionError(Exception):

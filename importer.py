@@ -1,8 +1,8 @@
 import json
 from pathlib import Path
 
-from school_lab.acceptance import SubmissionService
-from school_lab.validation import SubmissionError, decode_json
+from lab1.acceptance import SubmissionService
+from lab1.validation import SubmissionError, decode_json
 
 
 def import_jsonl(path: Path, service: SubmissionService) -> dict:
@@ -19,7 +19,7 @@ def import_jsonl(path: Path, service: SubmissionService) -> dict:
 
 
 def write_manifest(path: Path, submissions: list) -> None:
-    from school_lab.acceptance import submission_hash
+    from lab1.acceptance import submission_hash
 
     rows = [
         {
