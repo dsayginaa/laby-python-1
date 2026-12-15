@@ -1,0 +1,879 @@
+{
+  "report_version": "lab2-experiment-1",
+  "seed": 42,
+  "python": "3.9.6 (default, May 22 2026, 11:13:45) \n[Clang 21.0.0 (clang-2100.1.1.101)]",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "processor": "arm",
+  "corpus_submissions": 30,
+  "labelled_pairs": 137,
+  "split_family_ids": {
+    "train": [
+      "family-00",
+      "family-01",
+      "family-02",
+      "family-03"
+    ],
+    "validation": [
+      "family-04",
+      "family-05",
+      "family-06"
+    ],
+    "test": [
+      "family-07",
+      "family-08",
+      "family-09"
+    ]
+  },
+  "thresholds_chosen_on_validation": {
+    "token": 0.2916666666666667,
+    "tfidf": 0.23250358110269034,
+    "ml": 0.3234895140208007
+  },
+  "metrics": {
+    "token": {
+      "validation": {
+        "tp": 9,
+        "fp": 0,
+        "fn": 0,
+        "tn": 27,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "unknown": 0,
+        "unknown_rate": 0.0
+      },
+      "test": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 2,
+        "tn": 27,
+        "precision": 1.0,
+        "recall": 0.7777777777777778,
+        "f1": 0.8750000000000001,
+        "unknown": 0,
+        "unknown_rate": 0.0
+      }
+    },
+    "tfidf": {
+      "validation": {
+        "tp": 9,
+        "fp": 15,
+        "fn": 0,
+        "tn": 12,
+        "precision": 0.375,
+        "recall": 1.0,
+        "f1": 0.5454545454545454,
+        "unknown": 0,
+        "unknown_rate": 0.0
+      },
+      "test": {
+        "tp": 5,
+        "fp": 7,
+        "fn": 4,
+        "tn": 20,
+        "precision": 0.4166666666666667,
+        "recall": 0.5555555555555556,
+        "f1": 0.4761904761904762,
+        "unknown": 0,
+        "unknown_rate": 0.0
+      }
+    },
+    "ml": {
+      "validation": {
+        "tp": 5,
+        "fp": 1,
+        "fn": 4,
+        "tn": 26,
+        "precision": 0.8333333333333334,
+        "recall": 0.5555555555555556,
+        "f1": 0.6666666666666667,
+        "unknown": 0,
+        "unknown_rate": 0.0
+      },
+      "test": {
+        "tp": 5,
+        "fp": 5,
+        "fn": 4,
+        "tn": 22,
+        "precision": 0.5,
+        "recall": 0.5555555555555556,
+        "f1": 0.5263157894736842,
+        "unknown": 0,
+        "unknown_rate": 0.0
+      }
+    }
+  },
+  "template_only_pairs": 5,
+  "diagnostic_examples": [
+    {
+      "case": "template_only",
+      "pair_id": "pair-0001",
+      "expected_derivation_relation": false,
+      "token_score": 0.2647058823529412,
+      "shared_evidence": [
+        {
+          "feature": [
+            [
+              "NAME",
+              "def"
+            ],
+            [
+              "NAME",
+              "solve"
+            ],
+            [
+              "OP",
+              "("
+            ]
+          ],
+          "left_lines": [
+            3,
+            3
+          ],
+          "right_lines": [
+            3,
+            3
+          ]
+        },
+        {
+          "feature": [
+            [
+              "NAME",
+              "for"
+            ],
+            [
+              "NAME",
+              "number"
+            ],
+            [
+              "NAME",
+              "in"
+            ]
+          ],
+          "left_lines": [
+            5,
+            5
+          ],
+          "right_lines": [
+            4,
+            4
+          ]
+        },
+        {
+          "feature": [
+            [
+              "NAME",
+              "if"
+            ],
+            [
+              "NAME",
+              "number"
+            ],
+            [
+              "OP",
+              ">="
+            ]
+          ],
+          "left_lines": [
+            6,
+            6
+          ],
+          "right_lines": [
+            4,
+            4
+          ]
+        },
+        {
+          "feature": [
+            [
+              "NAME",
+              "number"
+            ],
+            [
+              "NAME",
+              "in"
+            ],
+            [
+              "NAME",
+              "values"
+            ]
+          ],
+          "left_lines": [
+            5,
+            5
+          ],
+          "right_lines": [
+            4,
+            4
+          ]
+        },
+        {
+          "feature": [
+            [
+              "NAME",
+              "number"
+            ],
+            [
+              "OP",
+              "*"
+            ],
+            [
+              "NAME",
+              "number"
+            ]
+          ],
+          "left_lines": [
+            7,
+            7
+          ],
+          "right_lines": [
+            4,
+            4
+          ]
+        }
+      ],
+      "comment": "Обе работы содержат разрешённый блок; он исключён из признаков."
+    },
+    {
+      "case": "independent",
+      "pair_id": "pair-0003",
+      "expected_derivation_relation": false,
+      "token_score": 0.023809523809523808,
+      "shared_evidence": [
+        {
+          "feature": [
+            [
+              "NAME",
+              "def"
+            ],
+            [
+              "NAME",
+              "solve"
+            ],
+            [
+              "OP",
+              "("
+            ]
+          ],
+          "left_lines": [
+            3,
+            3
+          ],
+          "right_lines": [
+            3,
+            3
+          ]
+        }
+      ],
+      "comment": "Работы из разных семейств всё равно могут иметь общие конструкции Python."
+    },
+    {
+      "case": "derived",
+      "pair_id": "pair-0055",
+      "expected_derivation_relation": true,
+      "token_score": 0.2,
+      "shared_evidence": [
+        {
+          "feature": [
+            [
+              "NAME",
+              "def"
+            ],
+            [
+              "NAME",
+              "solve"
+            ],
+            [
+              "OP",
+              "("
+            ]
+          ],
+          "left_lines": [
+            3,
+            3
+          ],
+          "right_lines": [
+            3,
+            3
+          ]
+        },
+        {
+          "feature": [
+            [
+              "NAME",
+              "total"
+            ],
+            [
+              "OP",
+              "="
+            ],
+            [
+              "NUMBER",
+              "0"
+            ]
+          ],
+          "left_lines": [
+            4,
+            4
+          ],
+          "right_lines": [
+            4,
+            4
+          ]
+        },
+        {
+          "feature": [
+            [
+              "NUMBER",
+              "0"
+            ],
+            [
+              "OP",
+              ":"
+            ],
+            [
+              "NAME",
+              "total"
+            ]
+          ],
+          "left_lines": [
+            6,
+            7
+          ],
+          "right_lines": [
+            6,
+            7
+          ]
+        },
+        {
+          "feature": [
+            [
+              "OP",
+              ")"
+            ],
+            [
+              "OP",
+              ":"
+            ],
+            [
+              "NAME",
+              "total"
+            ]
+          ],
+          "left_lines": [
+            3,
+            4
+          ],
+          "right_lines": [
+            3,
+            4
+          ]
+        },
+        {
+          "feature": [
+            [
+              "OP",
+              ":"
+            ],
+            [
+              "NAME",
+              "total"
+            ],
+            [
+              "OP",
+              "+="
+            ]
+          ],
+          "left_lines": [
+            6,
+            7
+          ],
+          "right_lines": [
+            6,
+            7
+          ]
+        }
+      ],
+      "comment": "Работы созданы из одного семейства; это учебная метка происхождения."
+    }
+  ],
+  "test_error_analysis": [
+    {
+      "method": "tfidf",
+      "category": "false_positive",
+      "pair_id": "pair-0102",
+      "expected_derivation_relation": false,
+      "predicted_derivation_relation": true,
+      "score": 0.5889473951698108,
+      "template_only": true,
+      "shared_evidence": [
+        {
+          "feature": [
+            [
+              "NAME",
+              "def"
+            ],
+            [
+              "NAME",
+              "solve"
+            ],
+            [
+              "OP",
+              "("
+            ]
+          ],
+          "left_lines": [
+            8,
+            8
+          ],
+          "right_lines": [
+            3,
+            3
+          ]
+        },
+        {
+          "feature": [
+            [
+              "NAME",
+              "for"
+            ],
+            [
+              "NAME",
+              "number"
+            ],
+            [
+              "NAME",
+              "in"
+            ]
+          ],
+          "left_lines": [
+            4,
+            4
+          ],
+          "right_lines": [
+            5,
+            5
+          ]
+        },
+        {
+          "feature": [
+            [
+              "NAME",
+              "in"
+            ],
+            [
+              "NAME",
+              "values"
+            ],
+            [
+              "OP",
+              ":"
+            ]
+          ],
+          "left_lines": [
+            4,
+            4
+          ],
+          "right_lines": [
+            5,
+            5
+          ]
+        },
+        {
+          "feature": [
+            [
+              "NAME",
+              "number"
+            ],
+            [
+              "NAME",
+              "in"
+            ],
+            [
+              "NAME",
+              "values"
+            ]
+          ],
+          "left_lines": [
+            4,
+            4
+          ],
+          "right_lines": [
+            5,
+            5
+          ]
+        },
+        {
+          "feature": [
+            [
+              "NAME",
+              "solve"
+            ],
+            [
+              "OP",
+              "("
+            ],
+            [
+              "NAME",
+              "values"
+            ]
+          ],
+          "left_lines": [
+            8,
+            8
+          ],
+          "right_lines": [
+            3,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "method": "tfidf",
+      "category": "false_positive",
+      "pair_id": "pair-0103",
+      "expected_derivation_relation": false,
+      "predicted_derivation_relation": true,
+      "score": 0.5889473951698108,
+      "template_only": false,
+      "shared_evidence": [
+        {
+          "feature": [
+            [
+              "NAME",
+              "def"
+            ],
+            [
+              "NAME",
+              "solve"
+            ],
+            [
+              "OP",
+              "("
+            ]
+          ],
+          "left_lines": [
+            8,
+            8
+          ],
+          "right_lines": [
+            4,
+            4
+          ]
+        },
+        {
+          "feature": [
+            [
+              "NAME",
+              "for"
+            ],
+            [
+              "NAME",
+              "number"
+            ],
+            [
+              "NAME",
+              "in"
+            ]
+          ],
+          "left_lines": [
+            4,
+            4
+          ],
+          "right_lines": [
+            6,
+            6
+          ]
+        },
+        {
+          "feature": [
+            [
+              "NAME",
+              "in"
+            ],
+            [
+              "NAME",
+              "values"
+            ],
+            [
+              "OP",
+              ":"
+            ]
+          ],
+          "left_lines": [
+            4,
+            4
+          ],
+          "right_lines": [
+            6,
+            6
+          ]
+        },
+        {
+          "feature": [
+            [
+              "NAME",
+              "number"
+            ],
+            [
+              "NAME",
+              "in"
+            ],
+            [
+              "NAME",
+              "values"
+            ]
+          ],
+          "left_lines": [
+            4,
+            4
+          ],
+          "right_lines": [
+            6,
+            6
+          ]
+        },
+        {
+          "feature": [
+            [
+              "NAME",
+              "solve"
+            ],
+            [
+              "OP",
+              "("
+            ],
+            [
+              "NAME",
+              "values"
+            ]
+          ],
+          "left_lines": [
+            8,
+            8
+          ],
+          "right_lines": [
+            4,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "method": "token",
+      "category": "false_negative",
+      "pair_id": "pair-0130",
+      "expected_derivation_relation": true,
+      "predicted_derivation_relation": false,
+      "score": 0.21739130434782608,
+      "template_only": false,
+      "shared_evidence": [
+        {
+          "feature": [
+            [
+              "NAME",
+              "def"
+            ],
+            [
+              "NAME",
+              "positive_squares"
+            ],
+            [
+              "OP",
+              "("
+            ]
+          ],
+          "left_lines": [
+            3,
+            3
+          ],
+          "right_lines": [
+            3,
+            3
+          ]
+        },
+        {
+          "feature": [
+            [
+              "NAME",
+              "def"
+            ],
+            [
+              "NAME",
+              "solve"
+            ],
+            [
+              "OP",
+              "("
+            ]
+          ],
+          "left_lines": [
+            8,
+            8
+          ],
+          "right_lines": [
+            8,
+            8
+          ]
+        },
+        {
+          "feature": [
+            [
+              "NAME",
+              "return"
+            ],
+            [
+              "NAME",
+              "sum"
+            ],
+            [
+              "OP",
+              "("
+            ]
+          ],
+          "left_lines": [
+            9,
+            9
+          ],
+          "right_lines": [
+            9,
+            9
+          ]
+        },
+        {
+          "feature": [
+            [
+              "NAME",
+              "sum"
+            ],
+            [
+              "OP",
+              "("
+            ],
+            [
+              "NAME",
+              "positive_squares"
+            ]
+          ],
+          "left_lines": [
+            9,
+            9
+          ],
+          "right_lines": [
+            9,
+            9
+          ]
+        },
+        {
+          "feature": [
+            [
+              "NUMBER",
+              "0"
+            ],
+            [
+              "OP",
+              ":"
+            ],
+            [
+              "NAME",
+              "yield"
+            ]
+          ],
+          "left_lines": [
+            5,
+            6
+          ],
+          "right_lines": [
+            5,
+            6
+          ]
+        }
+      ]
+    }
+  ],
+  "config": {
+    "config_version": "token-tfidf-1",
+    "token_n": 3,
+    "template_id": "template-import",
+    "allowed_templates": {
+      "template-import": "from typing import Iterable"
+    },
+    "split_by": "family_id",
+    "train_families": [
+      "family-00",
+      "family-01",
+      "family-02",
+      "family-03"
+    ],
+    "validation_families": [
+      "family-04",
+      "family-05",
+      "family-06"
+    ],
+    "test_families": [
+      "family-07",
+      "family-08",
+      "family-09"
+    ],
+    "processing_version": "corpus-1"
+  },
+  "corpus_manifest": "data/manifest.json",
+  "split_manifest": "data/split_manifest.json",
+  "benchmark": [
+    {
+      "records": 100,
+      "repeats": 3,
+      "seconds_median": 0.00016929100000007136,
+      "python_peak_bytes_median": 22803,
+      "seconds_runs": [
+        0.0002786249999999768,
+        0.00016841699999992077,
+        0.00016929100000007136
+      ],
+      "peak_runs": [
+        22803,
+        22803,
+        22803
+      ]
+    },
+    {
+      "records": 1000,
+      "repeats": 3,
+      "seconds_median": 0.0014684999999999837,
+      "python_peak_bytes_median": 22941,
+      "seconds_runs": [
+        0.0015467499999999301,
+        0.0014684999999999837,
+        0.0014632910000000887
+      ],
+      "peak_runs": [
+        22941,
+        22941,
+        22941
+      ]
+    },
+    {
+      "records": 5000,
+      "repeats": 3,
+      "seconds_median": 0.0072476659999999304,
+      "python_peak_bytes_median": 22947,
+      "seconds_runs": [
+        0.007131667000000008,
+        0.00725600000000004,
+        0.0072476659999999304
+      ],
+      "peak_runs": [
+        22947,
+        22947,
+        22947
+      ]
+    }
+  ],
+  "limitations": [
+    "Корпус учебный и синтетический",
+    "Результат означает только повод для ручного просмотра",
+    "tracemalloc измеряет Python-память, а не полную память процесса"
+  ],
+  "mlflow": "Пакет mlflow не установлен; отчёт experiment.json создан локально."
+}
