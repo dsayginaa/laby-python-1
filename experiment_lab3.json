@@ -1,0 +1,25 @@
+{
+  "workload": {
+    "jobs": 20,
+    "delay_seconds": 0.01,
+    "kind": "искусственная I/O-задержка"
+  },
+  "sequential": {
+    "concurrency_limit": 1,
+    "jobs": 20,
+    "seconds": 0.3434903749730438,
+    "throughput_per_second": 58.225794541024754,
+    "errors": 0,
+    "max_active": 1
+  },
+  "concurrent": {
+    "concurrency_limit": 3,
+    "jobs": 20,
+    "seconds": 0.18348858307581395,
+    "throughput_per_second": 108.99860724160906,
+    "errors": 0,
+    "max_active": 3
+  },
+  "python": "3.12.10 (v3.12.10:0cc81280367, Apr  8 2025, 08:46:59) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "platform": "macOS-26.6.2-arm64-arm-64bit"
+}

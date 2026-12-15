@@ -1,7 +1,7 @@
 {
   "report_version": "lab2-experiment-1",
   "seed": 42,
-  "python": "3.9.6 (default, May 22 2026, 11:13:45) \n[Clang 21.0.0 (clang-2100.1.1.101)]",
+  "python": "3.12.10 (v3.12.10:0cc81280367, Apr  8 2025, 08:46:59) [Clang 13.0.0 (clang-1300.0.29.30)]",
   "platform": "macOS-26.6.2-arm64-arm-64bit",
   "processor": "arm",
   "corpus_submissions": 30,
@@ -27,7 +27,7 @@
   "thresholds_chosen_on_validation": {
     "token": 0.2916666666666667,
     "tfidf": 0.23250358110269034,
-    "ml": 0.3234895140208007
+    "ml": 0.3234895140208006
   },
   "metrics": {
     "token": {
@@ -818,55 +818,55 @@
     ],
     "processing_version": "corpus-1"
   },
-  "corpus_manifest": "data/manifest.json",
+  "corpus_manifest": "data/lab2_manifest.json",
   "split_manifest": "data/split_manifest.json",
   "benchmark": [
     {
       "records": 100,
       "repeats": 3,
-      "seconds_median": 0.00016929100000007136,
-      "python_peak_bytes_median": 22803,
+      "seconds_median": 0.0001309579238295555,
+      "python_peak_bytes_median": 23095,
       "seconds_runs": [
-        0.0002786249999999768,
-        0.00016841699999992077,
-        0.00016929100000007136
+        0.00024375005159527063,
+        0.0001309579238295555,
+        0.00012020801659673452
       ],
       "peak_runs": [
-        22803,
-        22803,
-        22803
+        23095,
+        23095,
+        23095
       ]
     },
     {
       "records": 1000,
       "repeats": 3,
-      "seconds_median": 0.0014684999999999837,
-      "python_peak_bytes_median": 22941,
+      "seconds_median": 0.0010600830428302288,
+      "python_peak_bytes_median": 23233,
       "seconds_runs": [
-        0.0015467499999999301,
-        0.0014684999999999837,
-        0.0014632910000000887
+        0.0010421249317005277,
+        0.0011222910834476352,
+        0.0010600830428302288
       ],
       "peak_runs": [
-        22941,
-        22941,
-        22941
+        23233,
+        23233,
+        23233
       ]
     },
     {
       "records": 5000,
       "repeats": 3,
-      "seconds_median": 0.0072476659999999304,
-      "python_peak_bytes_median": 22947,
+      "seconds_median": 0.00515370792709291,
+      "python_peak_bytes_median": 23239,
       "seconds_runs": [
-        0.007131667000000008,
-        0.00725600000000004,
-        0.0072476659999999304
+        0.005237874924205244,
+        0.00515370792709291,
+        0.005037750001065433
       ],
       "peak_runs": [
-        22947,
-        22947,
-        22947
+        23239,
+        23239,
+        23239
       ]
     }
   ],

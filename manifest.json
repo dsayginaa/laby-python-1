@@ -1,0 +1,20 @@
+{
+  "processing_version": "import-1",
+  "items": [
+    {
+      "submission_id": "demo-001",
+      "assignment_id": "assignment-squares",
+      "submission_hash": "a5ff75cf7c887cfc071d437da7d4fb490d97e789389d1f37ebebf526c196d971"
+    },
+    {
+      "submission_id": "demo-002",
+      "assignment_id": "assignment-squares",
+      "submission_hash": "3a62e56a3c990c952c874b92fda829affd40a05b3ab72b34ed31db9949c14ac5"
+    },
+    {
+      "submission_id": "demo-003",
+      "assignment_id": "assignment-squares",
+      "submission_hash": "ae668bc6b682841c07f573e1a18e3f9ddd29d33d28f246c958489abb72f4367c"
+    }
+  ]
+}
