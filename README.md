@@ -13,7 +13,7 @@ cd путь/к/lab1
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -e .
-school-lab import data/submissions.jsonl
+lab1 import data/submissions.jsonl
 ```
 
 После запуска появится `manifest.json`. В терминале программа напечатает списки принятых записей, повторов и ошибок.
@@ -21,14 +21,14 @@ school-lab import data/submissions.jsonl
 Чтобы посмотреть работу baseline и stub:
 
 ```bash
-school-lab analyze-demo data/submissions.jsonl
+lab1 analyze-demo data/submissions.jsonl
 ```
 
 ## Что приложить к ЛР1
 
 Прикладывай папку проекта целиком или архив папки `lab1`: в ней есть исходники, пример JSONL, `pyproject.toml` и этот README. Когда преподаватель попросит отдельный manifest, приложи созданный после запуска `manifest.json`.
 
-Если установка не сработала из-за интернета, для быстрой проверки можно запустить `PYTHONPATH=src python3 -m school_lab.cli import data/submissions.jsonl`. Это не заменяет проверку установки пакета в требуемом Python.
+Если установка не сработала из-за интернета, для быстрой проверки можно запустить `PYTHONPATH=src python3 -m lab1.cli import data/submissions.jsonl`. Это не заменяет проверку установки пакета в требуемом Python.
 
 В PDF также требуется отчёт и проверки. Пока не отправляй эту папку как полностью завершённую лабораторную.
 

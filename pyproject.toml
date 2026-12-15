@@ -3,14 +3,14 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "school-analyzer-labs"
+name = "python-labs-1"
 version = "0.1.0"
 description = "Учебный проект для лабораторных работ AI/MLOps"
 requires-python = ">=3.12"
 dependencies = []
 
 [project.scripts]
-school-lab = "school_lab.cli:main"
+lab1 = "lab1.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
