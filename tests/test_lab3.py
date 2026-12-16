@@ -91,7 +91,7 @@ class StorageTests(unittest.TestCase):
             self.assertEqual(reopened.get_job(job["job_id"])["status"], "succeeded")
             self.assertEqual(len(reopened.list_reports("s-1")), 1)
 
-    def test_unfinished_job_is_marked_interrupted_after_restart(self):
+    def test_unfinished_job_is_requeued_after_restart(self):
         async def scenario(path):
             store = SQLiteStore(path)
             submission = make_submission(store)
@@ -99,9 +99,10 @@ class StorageTests(unittest.TestCase):
             job, _ = executor.enqueue(submission, "student-1", "baseline", "key-1")
             restarted = JobExecutor(SQLiteStore(path))
             await restarted.start()
+            await asyncio.wait_for(restarted.wait_idle(), timeout=2)
             result = restarted.store.get_job(job["job_id"])
-            self.assertEqual(result["status"], "failed")
-            self.assertEqual(result["error_code"], "interrupted")
+            self.assertEqual(result["status"], "succeeded")
+            self.assertEqual(len(restarted.store.list_reports("s-1")), 1)
             await restarted.stop()
 
         with tempfile.TemporaryDirectory() as folder:
@@ -185,8 +186,9 @@ class ExecutorTests(unittest.IsolatedAsyncioTestCase):
                 executor.enqueue(make_submission(store), "student-1", analyzer_id, "key")
                 await asyncio.wait_for(executor.wait_idle(), timeout=2)
                 job = store.get_job_by_key("key")
-                self.assertEqual(job["status"], "failed")
+                self.assertEqual(job["status"], "succeeded")
                 self.assertEqual(job["error_code"], expected)
+                self.assertEqual(job["report"]["processing_error"], expected)
                 await executor.stop()
 
     async def test_idempotency_replay_conflict_and_attempt_number(self):
