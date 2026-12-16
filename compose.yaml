@@ -1,0 +1,19 @@
+services:
+  api:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      LAB1_HOST: 0.0.0.0
+      LAB1_PORT: "8000"
+      LAB1_DB_PATH: /data/lab3.sqlite
+    volumes:
+      - lab1_data:/data
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health/ready', timeout=2)"]
+      interval: 10s
+      timeout: 3s
+      retries: 3
+
+volumes:
+  lab1_data:

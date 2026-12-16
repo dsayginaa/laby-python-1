@@ -1,0 +1,8 @@
+.git
+.venv
+__pycache__
+*.py[cod]
+data/*.sqlite*
+mlruns
+dist
+build

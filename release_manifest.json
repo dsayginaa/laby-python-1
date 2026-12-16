@@ -1,0 +1,25 @@
+{
+  "release": "release-1.0",
+  "package_version": "1.0.0",
+  "track": "AI/MLOps",
+  "python": "3.12.10",
+  "runtime_mode": "offline baseline and model stub",
+  "analyzers": {
+    "baseline": "1",
+    "model-stub": "1"
+  },
+  "evaluation": {
+    "lab2_seed": 42,
+    "lab2_corpus_submissions": 30,
+    "lab2_labelled_pairs": 137,
+    "lab2_result_file": "experiment.json",
+    "lab4_retry_experiment": "experiment_lab4.json"
+  },
+  "dependencies": "requirements-lock.txt",
+  "limitations": [
+    "The model adapter is a local stub; no external model is called.",
+    "Submitted code is treated as text and is never executed.",
+    "Demo bearer tokens are for local coursework only.",
+    "The service is a single-process demo and has not been independently run in a clean environment."
+  ]
+}

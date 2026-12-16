@@ -1,4 +1,4 @@
-# Лабораторные 1–3 — как запустить
+# Лабораторные 1–4 — как запустить
 
 ## Что это
 
@@ -12,7 +12,8 @@
 cd путь/к/laby-python-1
 python3 -m venv .venv
 source .venv/bin/activate
-python -m pip install -e ".[service]"
+python -m pip install -r requirements-lock.txt
+python -m pip install --no-deps -e .
 lab1 import data/submissions.jsonl
 ```
 
@@ -77,9 +78,74 @@ lab1-api
 PYTHONPATH=src python -m unittest discover -s tests -v
 ```
 
-При старте после перезапуска незавершённые задания помечаются `failed` с кодом `interrupted`. История готовых заданий и отчётов остаётся в SQLite.
+При старте после перезапуска незавершённые задания возвращаются в ограниченную очередь и выполняются повторно. Для одного процесса запускается один набор workers. История попыток и готовые отчёты остаются в SQLite.
 
 Отчёт по этой работе находится в `REPORT_LAB3.md`.
+
+## Лабораторная 4 — отказы и выпуск версии
+
+В ЛР4 добавлены до трёх попыток для временного отказа модели, ограниченная задержка с jitter, проверка ответа и fallback на локальный baseline. Постоянная ошибка не повторяется. Если fallback использован, в отчёте указаны `analyzer_id=baseline`, `fallback_from`, `processing_error`, а критерий помечен `insufficient_evidence` и требует ручного просмотра. Сдаваемый код анализатор не запускает; настоящий провайдер и сетевой вызов не подключены.
+
+В Swagger для демонстрации:
+
+1. Авторизуйся как студент: `Bearer student-demo-token`.
+2. Создай сдачу через `POST /submissions`; поле `ai_declaration` можно заполнить своим коротким описанием.
+3. Запусти `/submissions/{id}/analysis` с `analyzer_id=baseline` или `model-stub` и заголовком `Idempotency-Key`.
+4. Посмотри задание через `/jobs/{id}`, попытки через `/jobs/{id}/attempts`, отчёт и `report_id` в результате задания.
+5. Авторизуйся как преподаватель: `Bearer teacher-demo-token`. Сохрани ручное решение через `POST /reports/{report_id}/decisions`. Значения: `no_issue`, `needs_clarification`, `policy_violation`. Для последнего обязательно напиши пояснение в `rationale`.
+6. Вернись к студенту и открой `GET /submissions/{id}/feedback`. Решения хранятся отдельно от AI-отчёта и не заменяют его.
+
+`GET /health/live` проверяет, что процесс жив, а `GET /health/ready` — что SQLite отвечает. `GET /diagnostics` доступен только преподавателю и показывает количества заданий, длительность обработок и повторы. В журналах есть `correlation_id`, `job_id`, номер попытки, состояние, длительность, код ошибки и версия анализатора; код сдачи и токены туда не пишутся.
+
+### Резервная копия и восстановление SQLite
+
+Останови сервис перед обычным копированием базы. Для целостной резервной копии можно использовать встроенную команду SQLite:
+
+```bash
+sqlite3 data/lab3.sqlite ".backup 'data/lab3-backup.sqlite'"
+```
+
+Чтобы восстановить копию, останови сервис, затем выполни:
+
+```bash
+cp data/lab3-backup.sqlite data/lab3.sqlite
+```
+
+### Выпуск 1.0
+
+Версии библиотек зафиксированы в `requirements-lock.txt`. Описание сборки, версии анализаторов, seed и проверочного набора находится в `release_manifest.json`. Локальный baseline и stub работают без сети. Синтетический набор ЛР2 и его замеры лежат в `data/`, `experiment.json` и `experiment_lab3.json`.
+
+Для контейнерного запуска, если установлен Docker:
+
+```bash
+docker compose up --build
+```
+
+SQLite сохраняется в именованном томе `lab1_data`; API будет на `http://127.0.0.1:8000/docs`. Остановить сервис можно `docker compose down`, удалить вместе с базой — `docker compose down -v`. Docker в среде подготовки проекта отсутствовал, поэтому Compose-файл приложен, но запуск контейнера здесь не проверялся.
+
+Повторить измерение обработки временных отказов можно так:
+
+```bash
+PYTHONPATH=src python experiment_lab4.py
+```
+
+Команда перезапишет `experiment_lab4.json`. Она использует только локальный тестовый адаптер, seed 42 и не обращается в сеть.
+
+Собрать и установить пакет можно так:
+
+```bash
+python -m pip install build
+python -m build
+python -m pip install dist/python_labs_1-1.0.0-py3-none-any.whl
+```
+
+Полный набор проверок запускается командой ниже из корня проекта:
+
+```bash
+PYTHONPATH=src python -m unittest discover -s tests -v
+```
+
+Учебный проект не проверялся другим человеком в чистой среде в рамках этой работы; README содержит команды для такой проверки.
 
 ## Что приложить к лабораторным
 
@@ -87,6 +153,6 @@ PYTHONPATH=src python -m unittest discover -s tests -v
 
 Если установка не сработала из-за интернета, для быстрой проверки можно запустить `PYTHONPATH=src python3 -m lab1.cli import data/submissions.jsonl`. Это не заменяет проверку установки пакета в требуемом Python.
 
-Отчёты по ЛР1, ЛР2 и ЛР3 лежат отдельно в `REPORT.md`, `REPORT_LAB2.md` и `REPORT_LAB3.md`. Для ЛР3 приложи также `experiment_lab3.json` с измерением скорости.
+Отчёты по ЛР1–ЛР4 лежат отдельно в `REPORT.md`, `REPORT_LAB2.md`, `REPORT_LAB3.md` и `REPORT_LAB4.md`. Для ЛР3 приложи `experiment_lab3.json`, для ЛР4 — `experiment_lab4.json`.
 
 Все записи в `data/submissions.jsonl` и корпусе ЛР2 — выдуманные примеры. Код из записей программа не запускает. Метка `derivation_relation` означает только известное происхождение двух выдуманных примеров, а не обвинение или вывод о нарушении.

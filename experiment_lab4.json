@@ -1,0 +1,17 @@
+{
+  "experiment": "lab4-transient-retry",
+  "seed": 42,
+  "jobs": 20,
+  "max_attempts": 3,
+  "backoff_base_seconds": 0.001,
+  "backoff_cap_seconds": 0.005,
+  "seconds": 0.184558,
+  "jobs_per_second": 108.37,
+  "total_attempts": 60,
+  "retries": 40,
+  "succeeded": 20,
+  "failed": 0,
+  "fallback_count": 0,
+  "python": "3.12.10",
+  "platform": "macOS-26.6.2-arm64-arm-64bit"
+}
